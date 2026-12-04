@@ -6,6 +6,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 
 /**
@@ -25,5 +26,13 @@ fun SapaanPelapor(
             text = "Terima kasih sudah mengirim laporan hari ini.",
             style = MaterialTheme.typography.bodyMedium,
         )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+private fun SapaanPelaporPreview() {
+    MaterialTheme {
+        SapaanPelapor(namaPelapor = "Budi")
     }
 }
