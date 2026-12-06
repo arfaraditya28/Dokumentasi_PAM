@@ -1,0 +1,27 @@
+{
+  "laporan": [
+    {
+      "id": 1,
+      "judul": "Proyektor mati",
+      "lokasi": "GKU 1 R201",
+      "status": "Baru",
+      "dibuatPada": "2026-10-01"
+    },
+    {
+      "id": 2,
+      "judul": "AC mati",
+      "lokasi": "GKU 2 R305",
+      "status": "Diproses",
+      "petugas": "Pak Joko",
+      "dibuatPada": "2026-10-03"
+    },
+    {
+      "id": 3,
+      "judul": "Keran bocor",
+      "lokasi": "Perpustakaan",
+      "status": "Selesai",
+      "catatan": "Keran diganti",
+      "dibuatPada": "2026-10-05"
+    }
+  ]
+}
